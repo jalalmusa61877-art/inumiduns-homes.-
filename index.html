@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111714">
+  <meta name="description" content="Discover premium shortlet apartments and luxury stays with Inumidun's Homes in Lagos, Nigeria.">
+  <title>Inumidun's Homes | Luxury Shortlets Lagos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <p>DETTY DECEMBER IN LAGOS ✨ Discover your perfect luxury escape</p>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      <span>INUMIDUN'S</span>
+      <small>H O M E S</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#apartments" class="nav-cta">Explore Stays</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">YOUR LUXURY STAY STARTS HERE</span>
+        <h1>Stay Beautiful.<br><em>Live Luxuriously.</em></h1>
+        <p>
+          Experience exceptional shortlet apartments,
+          beautiful interiors and unforgettable moments
+          in the heart of Lagos.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#apartments" class="btn btn-gold">Explore Apartments</a>
+          <a href="#experience" class="btn btn-outline">Discover More</a>
+        </div>
+
+        <div class="hero-note">
+          <span>✦</span> Premium Stays. Exceptional Experiences.
+        </div>
+      </div>
+
+      <div class="hero-side-text">INUMIDUN'S HOMES · LAGOS</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>✦</strong> Premium Apartments</div>
+      <div><strong>✦</strong> Comfort & Privacy</div>
+      <div><strong>✦</strong> Easy Reservations</div>
+      <div><strong>✦</strong> Exceptional Service</div>
+    </section>
+
+    <section class="booking-search">
+      <div class="search-heading">
+        <span class="eyebrow">FIND YOUR PERFECT STAY</span>
+        <h2>Where would you love to stay?</h2>
+      </div>
+
+      <form id="searchForm" class="search-form">
+        <div class="search-field">
+          <label for="locationFilter">Location</label>
+          <select id="locationFilter">
+            <option value="">All Locations</option>
+            <option value="Lekki">Lekki</option>
+            <option value="Victoria Island">Victoria Island</option>
+            <option value="Ikoyi">Ikoyi</option>
+            <option value="Ikeja">Ikeja</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label for="guestFilter">Guests</label>
+          <select id="guestFilter">
+            <option value="">Any Guests</option>
+            <option value="1">1+ Guests</option>
+            <option value="2">2+ Guests</option>
+            <option value="4">4+ Guests</option>
+            <option value="6">6+ Guests</option>
+          </select>
+        </div>
+
+        <div class="search-field">
+          <label for="priceFilter">Maximum Budget</label>
+          <select id="priceFilter">
+            <option value="">Any Budget</option>
+            <option value="100000">₦100,000</option>
+            <option value="150000">₦150,000</option>
+            <option value="200000">₦200,000</option>
+            <option value="300000">₦300,000</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-dark">Search Stays</button>
+      </form>
+    </section>
+
+    <section class="apartments section-padding" id="apartments">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">HANDPICKED FOR YOU</span>
+          <h2>Explore Our <em>Luxury Stays</em></h2>
+          <p>Find a beautiful space that feels like home.</p>
+        </div>
+        <span class="collection-label">THE COLLECTION · 2026</span>
+      </div>
+
+      <div class="apartment-grid" id="apartmentGrid">
+
+        <article class="apartment-card"
+          data-location="Lekki" data-guests="4" data-price="120000">
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000&q=85" alt="Luxury modern apartment living room">
+            <span class="property-tag">GUEST FAVOURITE</span>
+            <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+          </div>
+          <div class="apartment-info">
+            <div class="property-location">📍 Lekki, Lagos</div>
+            <h3>Modern Luxury Apartment</h3>
+            <div class="property-features">
+              <span>🛏 2 Bedrooms</span>
+              <span>🚿 2 Bathrooms</span>
+              <span>👥 4 Guests</span>
+            </div>
+            <div class="property-bottom">
+              <div class="property-price">₦120,000 <small>/ night</small></div>
+              <button class="view-btn" data-property="0">View Details ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="apartment-card"
+          data-location="Victoria Island" data-guests="6" data-price="180000">
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=85" alt="Elegant luxury apartment interior">
+            <span class="property-tag">PREMIUM STAY</span>
+            <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+          </div>
+          <div class="apartment-info">
+            <div class="property-location">📍 Victoria Island, Lagos</div>
+            <h3>Signature Executive Suite</h3>
+            <div class="property-features">
+              <span>🛏 3 Bedrooms</span>
+              <span>🚿 3 Bathrooms</span>
+              <span>👥 6 Guests</span>
+            </div>
+            <div class="property-bottom">
+              <div class="property-price">₦180,000 <small>/ night</small></div>
+              <button class="view-btn" data-property="1">View Details ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="apartment-card"
+          data-location="Ikoyi" data-guests="2" data-price="95000">
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1000&q=85" alt="Contemporary stylish apartment">
+            <span class="property-tag">EXCLUSIVE</span>
+            <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+          </div>
+          <div class="apartment-info">
+            <div class="property-location">📍 Ikoyi, Lagos</div>
+            <h3>Contemporary Comfort Suite</h3>
+            <div class="property-features">
+              <span>🛏 1 Bedroom</span>
+              <span>🚿 1 Bathroom</span>
+              <span>👥 2 Guests</span>
+            </div>
+            <div class="property-bottom">
+              <div class="property-price">₦95,000 <small>/ night</small></div>
+              <button class="view-btn" data-property="2">View Details ↗</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults" hidden>No apartments match your search. Try another filter.</p>
+    </section>
+
+    <section class="experience section-padding" id="experience">
+      <div class="experience-image">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=85" alt="Beautiful luxury apartment interior">
+      </div>
+
+      <div class="experience-content">
+        <span class="eyebrow">MORE THAN JUST A PLACE TO STAY</span>
+        <h2>Every Stay Deserves<br><em>A Beautiful Experience.</em></h2>
+        <p>
+          At Inumidun's Homes, we believe where you stay
+          should be just as special as the memories you make.
+          Discover thoughtfully selected spaces designed
+          for comfort, relaxation and memorable moments.
+        </p>
+        <a href="#apartments" class="text-link">Discover Our Apartments ↗</a>
+      </div>
+    </section>
+
+    <section class="why-us section-padding" id="about">
+      <div class="center-heading">
+        <span class="eyebrow">THE INUMIDUN'S DIFFERENCE</span>
+        <h2>Why Guests Choose <em>Us</em></h2>
+        <p>We make finding and enjoying your next stay simple.</p>
+      </div>
+
+      <div class="benefit-grid">
+        <div class="benefit-card">
+          <span class="benefit-icon">✧</span>
+          <h3>Beautiful Spaces</h3>
+          <p>Enjoy carefully selected apartments with stylish interiors and inviting spaces.</p>
+        </div>
+
+        <div class="benefit-card">
+          <span class="benefit-icon">♧</span>
+          <h3>Comfort & Privacy</h3>
+          <p>Enjoy a relaxing environment designed to make you feel at home.</p>
+        </div>
+
+        <div class="benefit-card">
+          <span class="benefit-icon">♡</span>
+          <h3>Guest-Focused Service</h3>
+          <p>We put your comfort and experience at the centre of every stay.</p>
+        </div>
+
+        <div class="benefit-card">
+          <span class="benefit-icon">✦</span>
+          <h3>Simple Reservations</h3>
+          <p>Reach us easily and get assistance with your preferred apartment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-steps section-padding">
+      <div class="center-heading">
+        <span class="eyebrow">YOUR NEXT STAY, MADE EASY</span>
+        <h2>How It <em>Works</em></h2>
+        <p>Four simple steps to your perfect getaway.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span>01</span>
+          <h3>Explore</h3>
+          <p>Browse our available apartments and find your ideal space.</p>
+        </div>
+        <div class="step-card">
+          <span>02</span>
+          <h3>Choose</h3>
+          <p>Check the property details and select your preferred dates.</p>
+        </div>
+        <div class="step-card">
+          <span>03</span>
+          <h3>Connect</h3>
+          <p>Contact our team through WhatsApp to discuss your reservation.</p>
+        </div>
+        <div class="step-card">
+          <span>04</span>
+          <h3>Enjoy</h3>
+          <p>Complete your booking arrangements and enjoy your stay.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="december-banner">
+      <div class="december-content">
+        <span class="eyebrow">MAKE THIS DECEMBER SPECIAL</span>
+        <h2>Your Lagos Getaway<br><em>Awaits You.</em></h2>
+        <p>Beautiful spaces. Memorable moments. Exceptional stays.</p>
+        <a href="#apartments" class="btn btn-gold">Find Your Stay</a>
+      </div>
+    </section>
+
+    <section class="faq section-padding" id="faq">
+      <div class="center-heading">
+        <span class="eyebrow">NEED TO KNOW MORE?</span>
+        <h2>Frequently Asked <em>Questions</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>How do I book an apartment?</summary>
+          <p>Choose an apartment, check its details and contact our team through WhatsApp to begin your reservation.</p>
+        </details>
+        <details>
+          <summary>Are the apartment prices per night?</summary>
+          <p>Prices displayed on the website are nightly rates. Confirm your final booking price with our team.</p>
+        </details>
+        <details>
+          <summary>Can I book for multiple nights?</summary>
+          <p>Yes. Contact our team with your preferred check-in and check-out dates to confirm availability.</p>
+        </details>
+        <details>
+          <summary>Can I ask questions before booking?</summary>
+          <p>Absolutely. You can contact our team for apartment information, availability and booking assistance.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="contact-content">
+        <span class="eyebrow">LET'S MAKE IT HAPPEN</span>
+        <h2>Ready For Your<br><em>Next Beautiful Stay?</em></h2>
+        <p>Let's help you find the perfect apartment for your next Lagos experience.</p>
+        <a href="#" class="btn btn-gold whatsapp-main">Chat With Us on WhatsApp ↗</a>
+        <div class="contact-note">We're happy to help with your reservation enquiries.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo footer-logo">
+      <span>INUMIDUN'S</span>
+      <small>H O M E S</small>
+    </a>
+    <p>Luxury stays. Beautiful experiences.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="copyright">© 2026 Inumidun's Homes. All Rights Reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <a href="#" class="floating-whatsapp whatsapp-main" aria-label="Chat on WhatsApp">✆</a>
+
+  <div class="property-modal" id="propertyModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
